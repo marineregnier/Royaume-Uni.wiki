@@ -1,7 +1,25 @@
-# **Bienvenue !**
+# **B I E N V E N U E !**
 
-## **Ce site Web a été créer dans le but de me présenter. Vous pouvez d'ailleurs retrouver ma présentation ici et en apprendre plus sur mes voyages ici.**
 
-## **Bonne visite.**
+## **P R E S E N T A T I O N**
 
-### **- Marine**
+Ce site a pour objectif de présenter chacun des pays qui composent le Royaume-Uni, à savoir l'Angleterre, l'Ecosse, le Pays de Galles et enfin l'Irlande du Nord. Le Royaume-Uni, de son nom complet _Royaume-Uni de Grande Bretagne et d'Irlande du Nord_, est un pays d'Europe. Le Royaume-Uni, tel qu'on le connait aujourd'hui, a été finalisé en 1922.
+
+
+## **Q U E L Q U E S  D E F I N I T I O N S**
+
+Avant d'explorer ce site, il faut prendre en compte les différentes terminologies qui sont souvent utilisées de manière maladroite. Le Royaume-Uni se compose des quatre pays précédemment cités, tandis que la Grande Bretagne fait référence à l'île principale où se trouve l'Angleterre, l'Ecosse et le Pays de Galles, l'Irlande du Nord se situant sur l'île voisine, elle ne fait pas partie de la Grande Bretagne. Ci-dessous, vous pouvez retrouver une carte qui illustre cette distinction à prendre en compte.
+
+![](http://image.noelshack.com/fichiers/2021/37/5/1631895543-carte.png)
+
+
+## **M E N U**
+
+Si vous souhaitez en apprendre davantage sur le pays qui forment le Royaume-Uni, je vous invite à cliquer sur les liens ci-dessous :
+- Angleterre
+- Ecosse
+- Pays de Galles
+- Irlande du Nord
+
+
+**Bonne visite !**
