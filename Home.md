@@ -17,7 +17,7 @@ Avant d'explorer ce site, il faut prendre en compte les différentes terminologi
 
 Si vous souhaitez en apprendre davantage sur le Royaume-Uni, je vous invite à cliquer sur les liens ci-dessous :
 - Quelques dates clés du Royaume-Uni
-- La culture britannique
+- [La culture britannique](https://github.com/marineregnier/RoyaumeUni/wiki/CULTURE)
 
 
 **Bonne visite !**
