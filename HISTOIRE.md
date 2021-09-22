@@ -44,6 +44,13 @@
 
 &nbsp;
 
+Guerres       | Pertes militaires | Pertes civiles      | Pertes totales
+------------- | ----------------- | ------------------- | -------------
+1ère GM       |      885 138      |      109 000        |    994 138
+2de GM        |      326 000      |      62 000         |    388 000
+
+&nbsp;
+
 > ### _"Armez-vous et soyez des preux. Soyez tout prêts pour le conflit, car mieux vaut périr au combat que d'avoir sous les yeux le déshonneur de notre nation et de notre autel. Que tout se passe selon la volonté de Dieu qui est au ciel !" Winston Churchill en 1940 à propos de la Seconde Guerre Mondiale_
 
 &nbsp;
