@@ -44,6 +44,10 @@
 
 &nbsp;
 
+> ### _"Armez-vous et soyez des preux. Soyez tout prêts pour le conflit, car mieux vaut périr au combat que d'avoir sous les yeux le déshonneur de notre nation et de notre autel. Que tout se passe selon la volonté de Dieu qui est au ciel !" Winston Churchill en 1940 à propos de la Seconde Guerre Mondiale_
+
+&nbsp;
+
 ## **D A T E S &nbsp; I M P O R T A N T E S**
 
 **1918** - Les femmes de plus de 30 ans obtiennent le droit de vote
@@ -53,6 +57,10 @@
 **1980-1981** - La décolonisation de l'Empire britannique est marqué par l'indépendance du Zimbabwe et du Vanuata en 1980 et du Belize en 1981
 
 **1997** - Beaucoup considère la rétrocession de Hong-Kong comme la fin de l'Empire britannique
+
+&nbsp;
+
+> ### _"I know that women, once convinced that they are doing what is right, that their rebellion is just, will go on, no matter what the difficulties, no matter what the dangers, so long as there is a woman alive to hold up the flag of rebellion" - Emmeline Pankhurst à propos du mouvement des Suffragettes désirant le droit de vote pour les femmes britanniques_
 
 &nbsp;
 
