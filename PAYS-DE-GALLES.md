@@ -1,1 +1,0 @@
-# **P A Y S  D E  G A L L E S**
