@@ -49,3 +49,8 @@
 **1980-1981** - La décolonisation de l'Empire britannique est marqué par l'indépendance du Zimbabwe et du Vanuata en 1980 et du Belize en 1981
 
 **1997** - Beaucoup considère la rétrocession de Hong-Kong comme la fin de l'Empire britannique
+
+&nbsp;
+
+#  _**E N &nbsp; S A V O I R &nbsp; P L U S &nbsp; S U R &nbsp; L E &nbsp; R O Y A U M E - U N I**_
+- La culture britannique
