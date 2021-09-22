@@ -1,1 +1,0 @@
-# **I R L A N D E  D U  N O R D**
