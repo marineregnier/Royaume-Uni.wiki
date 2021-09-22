@@ -14,6 +14,10 @@
 
 &nbsp;
 
+> ### _“In my opinion, it gives us freedom, not the ultimate freedom that all nations desire.. but the freedom to achieve it.” - Michael Collins, à propos du traité anglo-irlandais_
+
+&nbsp;
+
 ## **G U E R R E S &nbsp; M O N D I A L E S**
 
 **1914** - La Première Guerre Mondiale débute le 4 août 1914 pour le Royaume après la déclaration de guerre de l'Empire allemand qui envahit la Belgique
@@ -53,4 +57,4 @@
 &nbsp;
 
 #  _**E N &nbsp; S A V O I R &nbsp; P L U S &nbsp; S U R &nbsp; L E &nbsp; R O Y A U M E - U N I**_
-- La culture britannique
+- [La culture britannique](https://github.com/marineregnier/RoyaumeUni/wiki/CULTURE)
